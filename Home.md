@@ -50,7 +50,7 @@ Quick Links
 
 [Getting Started](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/blob/main/README.md) — How to install, build, and run the tools.
 
-JSON to XML Conversion — Detailed process and usage.
+[JSON to XML Conversion](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/tree/main/tools/json-xml-converter-dotnet) — Detailed process and usage.
 
 EA Import — How to import PRSB XML into Enterprise Architect.
 
