@@ -1,5 +1,3 @@
-# PRSB Data Model Pipeline
-
 Welcome to the **PRSB Data Model Pipeline** wiki.
 This project provides a complete workflow for transforming [[Professional Record Standards Body (PRSB)](https://theprsb.org/)](https://theprsb.org/) healthcare information standards into structured models and interoperable formats.
 
