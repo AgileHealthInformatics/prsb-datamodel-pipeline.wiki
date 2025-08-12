@@ -50,15 +50,15 @@ Quick Links
 
 [Getting Started](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/blob/main/README.md) — How to install, build, and run the tools.
 
-[JSON to XML Conversion](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/tree/main/tools/json-xml-converter-dotnet) — Detailed process and usage.
+[JSON to XML Conversion](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/blob/main/docs/10-json-to-xml.md) — Detailed process and usage.
 
-EA Import — How to import PRSB XML into Enterprise Architect.
+[EA Import](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/blob/main/docs/20-ea-import.md) — How to import PRSB XML into Enterprise Architect.
 
-EA Transformation — Enrichment and normalisation steps.
+[EA Transformation](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/blob/main/docs/30-ea-transform.md) — Enrichment and normalisation steps.
 
-Exporters — Generating output for various healthcare standards.
+[Exporters](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/blob/main/docs/40-exporters.md) — Generating output for various healthcare standards.
 
-Examples — Sample input/output files.
+[Examples](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/tree/main/examples) — Sample input/output files.
 
 ## Who is this for?
 
