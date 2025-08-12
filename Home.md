@@ -48,7 +48,7 @@ This wiki is your guide to:
 
 Quick Links
 
-[Getting Started]() — How to install, build, and run the tools.
+[Getting Started](https://github.com/AgileHealthInformatics/prsb-datamodel-pipeline/blob/main/README.md) — How to install, build, and run the tools.
 
 JSON to XML Conversion — Detailed process and usage.
 
