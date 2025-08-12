@@ -55,10 +55,3 @@ The pipeline:
 * **Vendors**: Build openEHR templates directly from PRSB standards.
 * **Data Governance Teams**: Maintain a single authoritative model that drives multiple implementations.
 
----
-
-## Next Steps
-
-* **[[Getting Started](https://chatgpt.com/g/g-p-68387ee86270819184bb7066a8c323a1-prsb-standards/c/Getting-Started)](Getting-Started)** — Install, configure, and run the pipeline.
-* **[[JSON to XML Conversion](https://chatgpt.com/g/g-p-68387ee86270819184bb7066a8c323a1-prsb-standards/c/JSON-to-XML)](JSON-to-XML)** — Details of the first transformation step.
-* **[[Exporters](https://chatgpt.com/g/g-p-68387ee86270819184bb7066a8c323a1-prsb-standards/c/Exporters)](Exporters)** — Available output formats and mappings.
